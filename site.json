@@ -1,0 +1,12 @@
+{
+  "title": "test",
+  "subtitle": "test",
+  "description": "test",
+  "language": "zh-CN",
+  "url": "https://picklemanrick.github.io/notes",
+  "categories": [
+    { "slug": "test-one", "name": "test", "description": "test" },
+    { "slug": "test-two", "name": "test", "description": "test" },
+    { "slug": "test-three", "name": "test", "description": "test" }
+  ]
+}
